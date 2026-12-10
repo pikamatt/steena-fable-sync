@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-08T23:13:03.035655+00:00",
+  "lastUpdated": "2026-12-10T02:32:25.888547+00:00",
   "profile": {
     "displayName": "Steena",
     "profileUrl": "https://fable.co/fabler/steena-244021637723",
@@ -13,7 +13,7 @@
     },
     "current_reading": {
       "id": "17de8b82-286f-4ab2-8475-3f458cd1772d",
-      "count": 2,
+      "count": 1,
       "privacy": "everyone"
     },
     "finished": {
@@ -23,7 +23,7 @@
     },
     "did_not_finish": {
       "id": "592ee783-b082-44ef-add1-87392747e1f6",
-      "count": 2,
+      "count": 3,
       "privacy": "everyone"
     }
   },
@@ -2587,22 +2587,6 @@
       "sortValue": 13
     },
     {
-      "status": "current_reading",
-      "title": "Bodies of Work",
-      "author": "Clay McLeod Chapman",
-      "fableBookId": "f1a44516-5f08-4165-82b6-6f461c779d08",
-      "isbn": "9781835415948",
-      "genres": [],
-      "rating": null,
-      "favorite": false,
-      "hasReview": false,
-      "reviewLink": null,
-      "startedReading": "2026-06-20",
-      "finishedReading": null,
-      "note": null,
-      "sortValue": 9
-    },
-    {
       "status": "finished",
       "title": "Paint It All Red (Mindf*ck, #5)",
       "author": "S.T. Abby",
@@ -5026,6 +5010,22 @@
       "finishedReading": "2024-01-01",
       "note": null,
       "sortValue": 59
+    },
+    {
+      "status": "did_not_finish",
+      "title": "Bodies of Work",
+      "author": "Clay McLeod Chapman",
+      "fableBookId": "f1a44516-5f08-4165-82b6-6f461c779d08",
+      "isbn": "9781835415948",
+      "genres": [],
+      "rating": null,
+      "favorite": false,
+      "hasReview": false,
+      "reviewLink": null,
+      "startedReading": "2026-06-20",
+      "finishedReading": null,
+      "note": null,
+      "sortValue": 3
     },
     {
       "status": "did_not_finish",
