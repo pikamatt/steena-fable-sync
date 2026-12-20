@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-19T16:38:00.870133+00:00",
+  "lastUpdated": "2026-12-20T16:56:56.446423+00:00",
   "profile": {
     "displayName": "Steena",
     "profileUrl": "https://fable.co/fabler/steena-244021637723",
@@ -221,6 +221,7 @@
       "fableBookId": "9f5e580e-68ce-4ede-98db-be30489915f1",
       "isbn": "9781628863925",
       "genres": [
+        "Fiction",
         "Thrillers"
       ],
       "rating": null,
