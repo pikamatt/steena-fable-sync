@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-31T19:36:05.360532+00:00",
+  "lastUpdated": "2027-01-01T19:31:52.142004+00:00",
   "profile": {
     "displayName": "Steena",
     "profileUrl": "https://fable.co/fabler/steena-244021637723",
@@ -18,7 +18,7 @@
     },
     "finished": {
       "id": "d3b8d59b-5656-40d3-94ce-aaf917e262ed",
-      "count": 130,
+      "count": 131,
       "privacy": "everyone"
     },
     "did_not_finish": {
@@ -2586,6 +2586,24 @@
       "finishedReading": null,
       "note": null,
       "sortValue": 13
+    },
+    {
+      "status": "finished",
+      "title": "The Gift",
+      "author": "Freida McFadden",
+      "fableBookId": "52221db2-ea4c-491e-b610-e8784789eb56",
+      "isbn": "yfIMyxE28U",
+      "genres": [
+        "Thrillers"
+      ],
+      "rating": null,
+      "favorite": false,
+      "hasReview": false,
+      "reviewLink": null,
+      "startedReading": "2026-12-31",
+      "finishedReading": "2026-12-31",
+      "note": null,
+      "sortValue": 167
     },
     {
       "status": "finished",
